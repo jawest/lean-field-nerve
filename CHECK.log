@@ -1,0 +1,61 @@
+Verified 38 source modules, import closure, Lean and Mathlib pins
+✔ [1532/1569] Built FieldNerve.Internal.MappingComplex
+✔ [1586/1606] Built FieldNerve.Internal.FieldCohomologyModel
+✔ [1591/1606] Built FieldNerve.Internal.MappingSingle
+✔ [1593/1606] Built FieldNerve.Internal.MappingUnit
+✔ [1594/1610] Built FieldNerve.Internal.DgComplexes
+✔ [1596/1610] Built FieldNerve.Internal.MappingUnitDerived
+✔ [1597/1610] Built FieldNerve.Internal.MappingSimplicial
+✔ [1600/1610] Built FieldNerve.Internal.MappingUnitHomology
+✔ [1602/1615] Built FieldNerve.Internal.DgHZero
+✔ [1604/1634] Built FieldNerve.Internal.MappingSimplicialTests
+✔ [1625/1634] Built FieldNerve.Internal.FieldDgLocalization
+✔ [1627/1637] Built FieldNerve.Internal.DgMappingInvariance
+✔ [1629/1640] Built FieldNerve.Internal.MappingMoore
+✔ [1631/1642] Built FieldNerve.Internal.DgMappingShift
+✔ [1634/1642] Built FieldNerve.Internal.DgShiftFunctor
+✔ [1637/1654] Built FieldNerve.Internal.MappingHZero
+✔ [1646/1657] Built FieldNerve.Internal.DgShiftComposition
+✔ [1652/1671] Built FieldNerve.Internal.AlexanderWhitney
+✔ [1668/1674] Built FieldNerve.Internal.AlexanderWhitneyTensor
+✔ [1669/1720] Built FieldNerve.Internal.MappingKan
+✔ [1701/1721] Built FieldNerve.Internal.CubeFlags
+✔ [1702/1724] Built FieldNerve.Internal.AlexanderWhitneyDifferential
+✔ [1707/1732] Built FieldNerve.Internal.CubeKan
+✔ [1709/1732] Built FieldNerve.Internal.CoherentCorner
+✔ [1710/1732] Built FieldNerve.Internal.AlexanderWhitneyTotal
+✔ [1714/1732] Built FieldNerve.Internal.InnerHorn
+✔ [1715/1732] Built FieldNerve.Internal.NerveExtraction
+✔ [1716/1732] Built FieldNerve.Internal.MappingChainsComp
+✔ [1719/1732] Built FieldNerve.Internal.NervePrescriptions
+✔ [1721/1732] Built FieldNerve.Internal.AlexanderWhitneyAssociativity
+✔ [1722/1732] Built FieldNerve.Internal.AlexanderWhitneyUnit
+✔ [1723/1732] Built FieldNerve.Internal.AlexanderWhitneyOplax
+✔ [1724/1732] Built FieldNerve.Internal.AlexanderWhitneyGamma
+✔ [1725/1732] Built FieldNerve.Internal.MappingSimplicialComp
+✔ [1726/1732] Built FieldNerve.Internal.MappingSimplicialAssoc
+✔ [1727/1732] Built FieldNerve.Internal.MappingSSet
+✔ [1728/1732] Built FieldNerve.Internal.MappingHo
+✔ [1729/1732] Built FieldNerve.Internal.NerveAssembly
+✔ [1730/1732] Built FieldNerve.Shift
+✔ [1731/1732] Built FieldNerve
+Build completed successfully.
+FieldNerve audit passed for 40 modules and 1563 safe declarations. Axioms [propext, Classical.choice, Quot.sound]
+'GLCFoundations.cochainDgModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLCFoundations.cochainDgShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLCFoundations.dgShiftAddIso_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLCFoundations.mappingEnrichment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GLCFoundations.mappingSimplicialCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldNerve.enrichedShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldNerve.nerveShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldNerve.shiftMap_isIso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldNerve.quasicategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldNerve.homotopyCategory' depends on axioms: [propext, Classical.choice, Quot.sound]
+FieldNerve regression tests passed
+✔ [1733/1734] Built Client
+Build completed successfully.
+Downstream Lake client passed
+
+real	3m43.850s
+user	5m30.315s
+sys	0m22.586s
